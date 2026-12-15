@@ -13,7 +13,10 @@ export function QuestionCard({ question }: { question: QuestionMeta }) {
     <Link href={`/questions/${question.slug}`} className={styles.card}>
       <div className={styles.top}>
         <span className={styles.cat}>{question.category}</span>
-        <span className={styles[question.difficulty]}>{question.difficulty}</span>
+        <span className={styles.badges}>
+          {solved && <span className={styles.solved}>✓ Solved</span>}
+          <span className={styles[question.difficulty]}>{question.difficulty}</span>
+        </span>
       </div>
       <h3 className={styles.title}>{question.title}</h3>
       <div className={styles.tags}>
@@ -23,7 +26,6 @@ export function QuestionCard({ question }: { question: QuestionMeta }) {
           </span>
         ))}
       </div>
-      {solved && <span className={styles.solved}>✓ Solved</span>}
     </Link>
   )
 }
