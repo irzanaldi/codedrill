@@ -1,0 +1,9 @@
+{
+  "id": "count-primes",
+  "slug": "count-primes",
+  "title": "Count primes",
+  "difficulty": "medium",
+  "category": "Numbers",
+  "tags": ["numbers", "sieve"],
+  "languages": ["js"]
+}

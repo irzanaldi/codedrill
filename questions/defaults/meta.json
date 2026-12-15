@@ -1,0 +1,9 @@
+{
+  "id": "defaults",
+  "slug": "defaults",
+  "title": "Apply defaults",
+  "difficulty": "easy",
+  "category": "Objects",
+  "tags": ["objects", "merge"],
+  "languages": ["js"]
+}

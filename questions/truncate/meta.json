@@ -1,0 +1,9 @@
+{
+  "id": "truncate",
+  "slug": "truncate",
+  "title": "Truncate a string",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "slice"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "missing-number",
+  "slug": "missing-number",
+  "title": "Missing number",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "math"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "is-rotation",
+  "slug": "is-rotation",
+  "title": "String rotation",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "trick"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "product-except-self",
+  "slug": "product-except-self",
+  "title": "Product of array except self",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "prefix-suffix"],
+  "languages": ["js"]
+}

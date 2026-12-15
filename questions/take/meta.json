@@ -1,0 +1,9 @@
+{
+  "id": "take",
+  "slug": "take",
+  "title": "Take first n elements",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "slice"],
+  "languages": ["js"]
+}

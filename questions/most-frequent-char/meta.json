@@ -1,0 +1,9 @@
+{
+  "id": "most-frequent-char",
+  "slug": "most-frequent-char",
+  "title": "Most frequent character",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "counting"],
+  "languages": ["js"]
+}

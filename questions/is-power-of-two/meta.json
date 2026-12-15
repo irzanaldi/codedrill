@@ -1,0 +1,9 @@
+{
+  "id": "is-power-of-two",
+  "slug": "is-power-of-two",
+  "title": "Power of two",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "bitwise"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "union",
+  "slug": "union",
+  "title": "Array union",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "set"],
+  "languages": ["js"]
+}

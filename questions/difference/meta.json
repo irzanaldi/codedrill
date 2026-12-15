@@ -1,0 +1,9 @@
+{
+  "id": "difference",
+  "slug": "difference",
+  "title": "Array difference",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "set"],
+  "languages": ["js"]
+}

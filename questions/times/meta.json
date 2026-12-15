@@ -1,0 +1,9 @@
+{
+  "id": "times",
+  "slug": "times",
+  "title": "Times",
+  "difficulty": "easy",
+  "category": "FE Utils",
+  "tags": ["functions", "iteration"],
+  "languages": ["js"]
+}

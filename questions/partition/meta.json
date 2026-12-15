@@ -1,0 +1,9 @@
+{
+  "id": "partition",
+  "slug": "partition",
+  "title": "Partition an array",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "predicate"],
+  "languages": ["js"]
+}

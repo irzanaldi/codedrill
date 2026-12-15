@@ -1,0 +1,9 @@
+{
+  "id": "unary",
+  "slug": "unary",
+  "title": "Unary",
+  "difficulty": "easy",
+  "category": "FE Utils",
+  "tags": ["functions", "arity"],
+  "languages": ["js"]
+}

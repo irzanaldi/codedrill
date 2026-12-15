@@ -1,0 +1,9 @@
+{
+  "id": "repeat",
+  "slug": "repeat",
+  "title": "Repeat a string",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "polyfill"],
+  "languages": ["js"]
+}

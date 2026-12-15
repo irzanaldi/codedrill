@@ -1,0 +1,9 @@
+{
+  "id": "digital-root",
+  "slug": "digital-root",
+  "title": "Digital root",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "math"],
+  "languages": ["js"]
+}
