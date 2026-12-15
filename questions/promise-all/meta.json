@@ -1,0 +1,9 @@
+{
+  "id": "promise-all",
+  "slug": "promise-all",
+  "title": "Implement Promise.all()",
+  "difficulty": "medium",
+  "category": "Async",
+  "tags": ["async", "promises"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "async-series",
+  "slug": "async-series",
+  "title": "Run async tasks in series",
+  "difficulty": "medium",
+  "category": "Async",
+  "tags": ["async", "promises"],
+  "languages": ["js"]
+}

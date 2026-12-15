@@ -1,0 +1,9 @@
+{
+  "id": "promise-race",
+  "slug": "promise-race",
+  "title": "Implement Promise.race()",
+  "difficulty": "easy",
+  "category": "Async",
+  "tags": ["async", "promises"],
+  "languages": ["js"]
+}

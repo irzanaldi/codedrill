@@ -1,0 +1,9 @@
+{
+  "id": "retry",
+  "slug": "retry",
+  "title": "Implement retry()",
+  "difficulty": "medium",
+  "category": "Async",
+  "tags": ["async", "promises"],
+  "languages": ["js"]
+}

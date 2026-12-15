@@ -1,0 +1,9 @@
+{
+  "id": "memoize-async",
+  "slug": "memoize-async",
+  "title": "Memoize an async function",
+  "difficulty": "medium",
+  "category": "Async",
+  "tags": ["async", "promises", "caching"],
+  "languages": ["js"]
+}

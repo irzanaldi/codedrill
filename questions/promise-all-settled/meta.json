@@ -1,0 +1,9 @@
+{
+  "id": "promise-all-settled",
+  "slug": "promise-all-settled",
+  "title": "Implement Promise.allSettled()",
+  "difficulty": "medium",
+  "category": "Async",
+  "tags": ["async", "promises"],
+  "languages": ["js"]
+}

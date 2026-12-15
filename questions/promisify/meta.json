@@ -1,0 +1,9 @@
+{
+  "id": "promisify",
+  "slug": "promisify",
+  "title": "Implement promisify()",
+  "difficulty": "medium",
+  "category": "Async",
+  "tags": ["async", "promises", "callbacks"],
+  "languages": ["js"]
+}
