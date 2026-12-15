@@ -1,6 +1,6 @@
 import { loadQuestions } from '@/lib/questions/loader'
 import type { QuestionMeta } from '@/lib/grading/types'
-import { QuestionCard } from '@/components/QuestionCard'
+import { QuestionBrowser } from '@/components/QuestionBrowser'
 import styles from './page.module.css'
 
 export default function Home() {
@@ -26,16 +26,7 @@ export default function Home() {
           Practice coding-interview questions with instant, auto-graded feedback.
         </p>
       </header>
-
-      {questions.length === 0 ? (
-        <p className={styles.empty}>No questions yet.</p>
-      ) : (
-        <div className={styles.grid}>
-          {questions.map((q) => (
-            <QuestionCard key={q.slug} question={q} />
-          ))}
-        </div>
-      )}
+      <QuestionBrowser questions={questions} />
     </main>
   )
 }
