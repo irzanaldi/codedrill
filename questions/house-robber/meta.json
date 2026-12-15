@@ -1,0 +1,9 @@
+{
+  "id": "house-robber",
+  "slug": "house-robber",
+  "title": "House robber",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["dp", "arrays"],
+  "languages": ["js"]
+}

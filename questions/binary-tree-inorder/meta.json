@@ -1,0 +1,9 @@
+{
+  "id": "binary-tree-inorder",
+  "slug": "binary-tree-inorder",
+  "title": "Binary tree inorder traversal",
+  "difficulty": "medium",
+  "category": "Trees",
+  "tags": ["trees", "traversal"],
+  "languages": ["js"]
+}

@@ -5,7 +5,7 @@ import type { QuestionMeta } from '@/lib/grading/types'
 import { QuestionCard } from './QuestionCard'
 import styles from './QuestionBrowser.module.css'
 
-const CATEGORY_ORDER = ['FE Utils', 'Async', 'Strings', 'Arrays', 'Numbers', 'Objects']
+const CATEGORY_ORDER = ['FE Utils', 'Async', 'Strings', 'Arrays', 'Numbers', 'Objects', 'Trees', 'Graphs', 'DP', 'Backtracking']
 
 function orderCategories(cats: string[]): string[] {
   const rank = (c: string) => {

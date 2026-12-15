@@ -1,0 +1,9 @@
+{
+  "id": "longest-increasing-subsequence",
+  "slug": "longest-increasing-subsequence",
+  "title": "Longest increasing subsequence",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["dp", "arrays"],
+  "languages": ["js"]
+}

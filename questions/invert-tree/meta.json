@@ -1,0 +1,9 @@
+{
+  "id": "invert-tree",
+  "slug": "invert-tree",
+  "title": "Invert a binary tree",
+  "difficulty": "medium",
+  "category": "Trees",
+  "tags": ["trees", "recursion"],
+  "languages": ["js"]
+}

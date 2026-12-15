@@ -1,0 +1,9 @@
+{
+  "id": "max-depth",
+  "slug": "max-depth",
+  "title": "Maximum depth of binary tree",
+  "difficulty": "easy",
+  "category": "Trees",
+  "tags": ["trees", "recursion"],
+  "languages": ["js"]
+}

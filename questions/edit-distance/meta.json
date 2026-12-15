@@ -1,0 +1,9 @@
+{
+  "id": "edit-distance",
+  "slug": "edit-distance",
+  "title": "Edit distance",
+  "difficulty": "hard",
+  "category": "Strings",
+  "tags": ["dp", "strings"],
+  "languages": ["js"]
+}

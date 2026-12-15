@@ -1,0 +1,9 @@
+{
+  "id": "trapping-rain-water",
+  "slug": "trapping-rain-water",
+  "title": "Trapping rain water",
+  "difficulty": "hard",
+  "category": "Arrays",
+  "tags": ["arrays", "two-pointer"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "merge-intervals",
+  "slug": "merge-intervals",
+  "title": "Merge intervals",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "sorting"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "num-islands",
+  "slug": "num-islands",
+  "title": "Number of islands",
+  "difficulty": "medium",
+  "category": "Graphs",
+  "tags": ["graphs", "dfs", "grid"],
+  "languages": ["js"]
+}

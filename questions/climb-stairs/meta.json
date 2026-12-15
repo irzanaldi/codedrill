@@ -1,0 +1,9 @@
+{
+  "id": "climb-stairs",
+  "slug": "climb-stairs",
+  "title": "Climbing stairs",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["dp", "fibonacci"],
+  "languages": ["js"]
+}

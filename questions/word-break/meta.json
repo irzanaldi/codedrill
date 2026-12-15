@@ -1,0 +1,9 @@
+{
+  "id": "word-break",
+  "slug": "word-break",
+  "title": "Word break",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["dp", "strings"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "unique-paths",
+  "slug": "unique-paths",
+  "title": "Unique paths",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["dp", "grid"],
+  "languages": ["js"]
+}

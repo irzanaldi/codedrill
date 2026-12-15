@@ -1,0 +1,9 @@
+{
+  "id": "subsets",
+  "slug": "subsets",
+  "title": "Subsets (power set)",
+  "difficulty": "medium",
+  "category": "Backtracking",
+  "tags": ["backtracking", "arrays"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "coin-change",
+  "slug": "coin-change",
+  "title": "Coin change",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["dp", "greedy-trap"],
+  "languages": ["js"]
+}

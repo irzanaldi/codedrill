@@ -1,0 +1,9 @@
+{
+  "id": "generate-parentheses",
+  "slug": "generate-parentheses",
+  "title": "Generate parentheses",
+  "difficulty": "medium",
+  "category": "Backtracking",
+  "tags": ["backtracking", "strings"],
+  "languages": ["js"]
+}

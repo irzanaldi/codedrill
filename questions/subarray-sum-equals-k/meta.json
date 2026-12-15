@@ -1,0 +1,9 @@
+{
+  "id": "subarray-sum-equals-k",
+  "slug": "subarray-sum-equals-k",
+  "title": "Subarray sum equals K",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "prefix-sum"],
+  "languages": ["js"]
+}

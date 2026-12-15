@@ -1,0 +1,9 @@
+{
+  "id": "three-sum",
+  "slug": "three-sum",
+  "title": "3Sum",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "two-pointer"],
+  "languages": ["js"]
+}

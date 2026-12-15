@@ -1,0 +1,9 @@
+{
+  "id": "container-most-water",
+  "slug": "container-most-water",
+  "title": "Container with most water",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "two-pointer"],
+  "languages": ["js"]
+}

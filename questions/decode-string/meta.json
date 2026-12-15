@@ -1,0 +1,9 @@
+{
+  "id": "decode-string",
+  "slug": "decode-string",
+  "title": "Decode string",
+  "difficulty": "medium",
+  "category": "Strings",
+  "tags": ["strings", "stack"],
+  "languages": ["js"]
+}
