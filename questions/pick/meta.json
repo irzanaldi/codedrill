@@ -1,0 +1,9 @@
+{
+  "id": "pick",
+  "slug": "pick",
+  "title": "Implement pick()",
+  "difficulty": "easy",
+  "category": "Objects",
+  "tags": ["objects"],
+  "languages": ["js"]
+}

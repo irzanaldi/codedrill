@@ -1,0 +1,9 @@
+{
+  "id": "unique",
+  "slug": "unique",
+  "title": "Unique array",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "set"],
+  "languages": ["js"]
+}

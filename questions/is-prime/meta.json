@@ -1,0 +1,9 @@
+{
+  "id": "is-prime",
+  "slug": "is-prime",
+  "title": "Is prime",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "math"],
+  "languages": ["js"]
+}

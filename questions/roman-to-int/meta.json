@@ -1,0 +1,9 @@
+{
+  "id": "roman-to-int",
+  "slug": "roman-to-int",
+  "title": "Roman to integer",
+  "difficulty": "medium",
+  "category": "Numbers",
+  "tags": ["strings", "math"],
+  "languages": ["js"]
+}

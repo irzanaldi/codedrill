@@ -1,0 +1,9 @@
+{
+  "id": "fizzbuzz",
+  "slug": "fizzbuzz",
+  "title": "FizzBuzz",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "loops"],
+  "languages": ["js"]
+}

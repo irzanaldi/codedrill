@@ -1,0 +1,9 @@
+{
+  "id": "deep-equal",
+  "slug": "deep-equal",
+  "title": "Implement deepEqual()",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["objects", "recursion"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "first-unique-char",
+  "slug": "first-unique-char",
+  "title": "First unique character",
+  "difficulty": "medium",
+  "category": "Strings",
+  "tags": ["strings", "hash-map"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "classnames",
+  "slug": "classnames",
+  "title": "Implement classNames()",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["strings", "objects"],
+  "languages": ["js"]
+}

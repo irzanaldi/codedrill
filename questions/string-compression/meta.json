@@ -1,0 +1,9 @@
+{
+  "id": "string-compression",
+  "slug": "string-compression",
+  "title": "String compression (RLE)",
+  "difficulty": "medium",
+  "category": "Strings",
+  "tags": ["strings", "two-pointer"],
+  "languages": ["js"]
+}

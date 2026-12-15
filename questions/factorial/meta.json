@@ -1,0 +1,9 @@
+{
+  "id": "factorial",
+  "slug": "factorial",
+  "title": "Factorial",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "math"],
+  "languages": ["js"]
+}

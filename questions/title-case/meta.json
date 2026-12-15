@@ -1,0 +1,9 @@
+{
+  "id": "title-case",
+  "slug": "title-case",
+  "title": "Title case",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings"],
+  "languages": ["js"]
+}

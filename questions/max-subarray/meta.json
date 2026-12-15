@@ -1,0 +1,9 @@
+{
+  "id": "max-subarray",
+  "slug": "max-subarray",
+  "title": "Maximum subarray sum",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "kadane"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "pipe",
+  "slug": "pipe",
+  "title": "Implement pipe()",
+  "difficulty": "easy",
+  "category": "FE Utils",
+  "tags": ["functions", "composition"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "compose",
+  "slug": "compose",
+  "title": "Implement compose()",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["functions", "composition"],
+  "languages": ["js"]
+}

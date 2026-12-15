@@ -1,0 +1,9 @@
+{
+  "id": "zip",
+  "slug": "zip",
+  "title": "Zip two arrays",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays"],
+  "languages": ["js"]
+}

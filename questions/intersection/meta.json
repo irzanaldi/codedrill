@@ -1,0 +1,9 @@
+{
+  "id": "intersection",
+  "slug": "intersection",
+  "title": "Array intersection",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "set"],
+  "languages": ["js"]
+}

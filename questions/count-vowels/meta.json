@@ -1,0 +1,9 @@
+{
+  "id": "count-vowels",
+  "slug": "count-vowels",
+  "title": "Count vowels",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "counting"],
+  "languages": ["js"]
+}

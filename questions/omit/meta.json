@@ -1,0 +1,9 @@
+{
+  "id": "omit",
+  "slug": "omit",
+  "title": "Implement omit()",
+  "difficulty": "easy",
+  "category": "Objects",
+  "tags": ["objects"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "once",
+  "slug": "once",
+  "title": "Implement once()",
+  "difficulty": "easy",
+  "category": "FE Utils",
+  "tags": ["functions", "closures"],
+  "languages": ["js"]
+}
