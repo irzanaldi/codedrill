@@ -231,6 +231,91 @@
   white-space: pre;
 }
 
+.approach {
+  margin-top: 1.5rem;
+  border: 1px solid #1e3a5f;
+  border-radius: 8px;
+  background: #0d1a2b;
+}
+
+.approachToggle {
+  cursor: pointer;
+  padding: 0.6rem 0.9rem;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #bfdbfe;
+  user-select: none;
+  list-style: none;
+}
+
+.approachToggle::-webkit-details-marker {
+  display: none;
+}
+
+.approachToggle::before {
+  content: '▸';
+  color: #3b82f6;
+  margin-right: 0.5rem;
+}
+
+.approach[open] .approachToggle::before {
+  content: '▾';
+}
+
+.approach[open] .approachToggle {
+  border-bottom: 1px solid #1e3a5f;
+}
+
+.approachBody {
+  padding: 0.3rem 0.9rem 0.9rem;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+
+.approachBody :global(h2),
+.approachBody :global(h3) {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #93c5fd;
+  margin: 1rem 0 0.35rem;
+}
+
+.approachBody :global(p) {
+  margin: 0.4rem 0;
+}
+
+.approachBody :global(ul),
+.approachBody :global(ol) {
+  margin: 0.4rem 0;
+  padding-left: 1.2rem;
+}
+
+.approachBody :global(li) {
+  margin: 0.2rem 0;
+}
+
+.approachBody :global(code) {
+  background: #1e293b;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+.approachBody :global(pre) {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  padding: 0.85rem;
+  overflow-x: auto;
+}
+
+.approachBody :global(pre code) {
+  background: none;
+  padding: 0;
+}
+
 @media (max-width: 760px) {
   /* Stack everything in natural document flow — no flex/grid height tricks
      that collapse the Monaco editor on mobile. */

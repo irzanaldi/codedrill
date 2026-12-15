@@ -20,4 +20,5 @@ export interface Question extends QuestionMeta {
   starter: string // starter code
   solution: string // reference solution
   tests: string // test harness source
+  explanation: string // markdown walkthrough (approach), '' if none
 }

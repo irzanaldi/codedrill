@@ -15,6 +15,13 @@ export function loadQuestion(slug: string): Question {
   const base = path.join(DIR, slug)
   const meta = JSON.parse(fs.readFileSync(path.join(base, 'meta.json'), 'utf8')) as QuestionMeta
   const read = (f: string) => fs.readFileSync(path.join(base, f), 'utf8')
+  const readOptional = (f: string) => {
+    try {
+      return fs.readFileSync(path.join(base, f), 'utf8')
+    } catch {
+      return ''
+    }
+  }
   return {
     ...meta,
     slug,
@@ -22,5 +29,6 @@ export function loadQuestion(slug: string): Question {
     starter: read('starter.js'),
     solution: read('solution.js'),
     tests: read('tests.js'),
+    explanation: readOptional('explanation.md'),
   }
 }

@@ -59,6 +59,14 @@ export function QuestionWorkspace({ question }: { question: Question }) {
           <div className={styles.markdown}>
             <ReactMarkdown>{question.prompt}</ReactMarkdown>
           </div>
+          {question.explanation && (
+            <details className={styles.approach}>
+              <summary className={styles.approachToggle}>Approach &amp; explanation</summary>
+              <div className={styles.approachBody}>
+                <ReactMarkdown>{question.explanation}</ReactMarkdown>
+              </div>
+            </details>
+          )}
           <details className={styles.solution}>
             <summary className={styles.solutionToggle}>Show solution</summary>
             <p className={styles.solutionNote}>
