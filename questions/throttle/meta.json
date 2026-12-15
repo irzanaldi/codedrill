@@ -1,0 +1,9 @@
+{
+  "id": "throttle",
+  "slug": "throttle",
+  "title": "Implement throttle()",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["timing", "functions"],
+  "languages": ["js"]
+}

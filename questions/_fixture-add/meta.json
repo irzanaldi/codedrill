@@ -1,0 +1,9 @@
+{
+  "id": "add",
+  "slug": "_fixture-add",
+  "title": "Add",
+  "difficulty": "easy",
+  "category": "String/Array Logic",
+  "tags": ["math"],
+  "languages": ["js"]
+}
