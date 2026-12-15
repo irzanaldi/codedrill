@@ -10,10 +10,7 @@ import { CodeEditor } from './Editor'
 import { TestResults } from './TestResults'
 import styles from './QuestionWorkspace.module.css'
 
-// Reference solution is stripped server-side; the client never receives it.
-type ClientQuestion = Omit<Question, 'solution'>
-
-export function QuestionWorkspace({ question }: { question: ClientQuestion }) {
+export function QuestionWorkspace({ question }: { question: Question }) {
   const { progress, loaded, markSolved, saveCode } = useProgress()
   const [code, setCode] = useState(question.starter)
   const [results, setResults] = useState<TestResult[] | null>(null)
@@ -62,6 +59,16 @@ export function QuestionWorkspace({ question }: { question: ClientQuestion }) {
           <div className={styles.markdown}>
             <ReactMarkdown>{question.prompt}</ReactMarkdown>
           </div>
+          <details className={styles.solution}>
+            <summary className={styles.solutionToggle}>Show solution</summary>
+            <p className={styles.solutionNote}>
+              Reference answer — this is what a correct, idiomatic solution looks like. The
+              approach is in the hint (blockquote) above; try it yourself first.
+            </p>
+            <pre className={styles.solutionCode}>
+              <code>{question.solution}</code>
+            </pre>
+          </details>
         </section>
 
         <section className={styles.work}>

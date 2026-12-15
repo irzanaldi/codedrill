@@ -177,6 +177,60 @@
   overflow-y: auto;
 }
 
+.solution {
+  margin-top: 1.5rem;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  background: #020617;
+}
+
+.solutionToggle {
+  cursor: pointer;
+  padding: 0.6rem 0.9rem;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #e2e8f0;
+  user-select: none;
+  list-style: none;
+}
+
+.solutionToggle::-webkit-details-marker {
+  display: none;
+}
+
+.solutionToggle::before {
+  content: '▸';
+  color: #64748b;
+  margin-right: 0.5rem;
+}
+
+.solution[open] .solutionToggle::before {
+  content: '▾';
+}
+
+.solution[open] .solutionToggle {
+  border-bottom: 1px solid #1e293b;
+}
+
+.solutionNote {
+  margin: 0;
+  padding: 0.7rem 0.9rem 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #94a3b8;
+}
+
+.solutionCode {
+  margin: 0.7rem 0 0;
+  padding: 0.9rem;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: #e2e8f0;
+  white-space: pre;
+}
+
 @media (max-width: 760px) {
   /* Stack everything in natural document flow — no flex/grid height tricks
      that collapse the Monaco editor on mobile. */

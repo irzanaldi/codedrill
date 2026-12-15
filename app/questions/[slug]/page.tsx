@@ -22,7 +22,7 @@ export default async function QuestionPage({
     notFound()
   }
 
-  // Never send the reference solution to the client.
-  const { solution: _solution, ...clientQuestion } = question
-  return <QuestionWorkspace question={clientQuestion} />
+  // The reference solution ships to the client so the workspace can offer a
+  // "Show solution" reveal — this is a learning tool, not a graded exam.
+  return <QuestionWorkspace question={question} />
 }
