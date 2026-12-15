@@ -178,17 +178,43 @@
 }
 
 @media (max-width: 760px) {
+  /* Stack everything in natural document flow — no flex/grid height tricks
+     that collapse the Monaco editor on mobile. */
   .page {
+    display: block;
     height: auto;
+    min-height: 100dvh;
   }
   .panes {
-    grid-template-columns: 1fr;
+    display: block;
+    min-height: 0;
   }
   .prompt {
     border-right: none;
     border-bottom: 1px solid #1e293b;
+    overflow-y: visible;
+    padding: 1rem 1.1rem;
+  }
+  .work {
+    display: block;
   }
   .editor {
-    height: 55dvh;
+    height: 420px;
+  }
+  .toolbar {
+    position: sticky;
+    bottom: 0;
+    background: #0b1120;
+    z-index: 2;
+  }
+  .results {
+    max-height: none;
+    overflow-y: visible;
+  }
+  .markdown {
+    font-size: 0.9rem;
+  }
+  .markdown :global(pre) {
+    font-size: 0.8rem;
   }
 }
