@@ -1,0 +1,3 @@
+function createEmitter() {
+  // your code
+}

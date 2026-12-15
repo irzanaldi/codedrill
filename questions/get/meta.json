@@ -1,0 +1,9 @@
+{
+  "id": "get",
+  "slug": "get",
+  "title": "Implement get()",
+  "difficulty": "medium",
+  "category": "Objects",
+  "tags": ["objects", "paths"],
+  "languages": ["js"]
+}

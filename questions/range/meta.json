@@ -1,0 +1,9 @@
+{
+  "id": "range",
+  "slug": "range",
+  "title": "Build a range",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "numbers"],
+  "languages": ["js"]
+}

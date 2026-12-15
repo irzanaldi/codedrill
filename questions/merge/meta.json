@@ -1,0 +1,9 @@
+{
+  "id": "merge",
+  "slug": "merge",
+  "title": "Deep merge objects",
+  "difficulty": "medium",
+  "category": "Objects",
+  "tags": ["objects", "recursion"],
+  "languages": ["js"]
+}

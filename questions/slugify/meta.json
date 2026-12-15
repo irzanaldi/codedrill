@@ -1,0 +1,9 @@
+{
+  "id": "slugify",
+  "slug": "slugify",
+  "title": "Slugify a string",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "regex"],
+  "languages": ["js"]
+}

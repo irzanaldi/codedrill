@@ -1,0 +1,9 @@
+{
+  "id": "bind-polyfill",
+  "slug": "bind-polyfill",
+  "title": "Implement bind()",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["functions", "this"],
+  "languages": ["js"]
+}

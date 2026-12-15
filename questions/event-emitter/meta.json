@@ -1,0 +1,9 @@
+{
+  "id": "event-emitter",
+  "slug": "event-emitter",
+  "title": "Build an EventEmitter",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["events", "pub-sub"],
+  "languages": ["js"]
+}

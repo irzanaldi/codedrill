@@ -1,0 +1,9 @@
+{
+  "id": "caesar-cipher",
+  "slug": "caesar-cipher",
+  "title": "Caesar cipher",
+  "difficulty": "medium",
+  "category": "Strings",
+  "tags": ["strings", "ascii"],
+  "languages": ["js"]
+}

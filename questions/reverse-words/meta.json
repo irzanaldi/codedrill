@@ -1,0 +1,9 @@
+{
+  "id": "reverse-words",
+  "slug": "reverse-words",
+  "title": "Reverse the words",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings"],
+  "languages": ["js"]
+}
