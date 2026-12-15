@@ -1,0 +1,9 @@
+{
+  "id": "curry",
+  "slug": "curry",
+  "title": "Implement curry()",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["functions", "closures"],
+  "languages": ["js"]
+}

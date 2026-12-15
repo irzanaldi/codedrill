@@ -1,0 +1,9 @@
+{
+  "id": "flatten",
+  "slug": "flatten",
+  "title": "Flatten a nested array",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "recursion"],
+  "languages": ["js"]
+}

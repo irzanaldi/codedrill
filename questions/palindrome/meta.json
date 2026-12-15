@@ -1,0 +1,9 @@
+{
+  "id": "palindrome",
+  "slug": "palindrome",
+  "title": "Valid palindrome",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "two-pointer"],
+  "languages": ["js"]
+}

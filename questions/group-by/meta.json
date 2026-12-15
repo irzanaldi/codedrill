@@ -1,0 +1,9 @@
+{
+  "id": "group-by",
+  "slug": "group-by",
+  "title": "Implement groupBy()",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "objects"],
+  "languages": ["js"]
+}

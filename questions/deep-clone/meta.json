@@ -1,0 +1,9 @@
+{
+  "id": "deep-clone",
+  "slug": "deep-clone",
+  "title": "Implement deepClone()",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["objects", "recursion"],
+  "languages": ["js"]
+}

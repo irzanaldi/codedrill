@@ -1,0 +1,9 @@
+{
+  "id": "debounce",
+  "slug": "debounce",
+  "title": "Implement debounce()",
+  "difficulty": "easy",
+  "category": "FE Utils",
+  "tags": ["timing", "functions"],
+  "languages": ["js"]
+}

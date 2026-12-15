@@ -1,0 +1,9 @@
+{
+  "id": "memoize",
+  "slug": "memoize",
+  "title": "Implement memoize()",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["functions", "caching"],
+  "languages": ["js"]
+}

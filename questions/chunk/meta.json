@@ -1,0 +1,9 @@
+{
+  "id": "chunk",
+  "slug": "chunk",
+  "title": "Chunk an array",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "slicing"],
+  "languages": ["js"]
+}

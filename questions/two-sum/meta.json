@@ -1,0 +1,9 @@
+{
+  "id": "two-sum",
+  "slug": "two-sum",
+  "title": "Two Sum",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "hash-map"],
+  "languages": ["js"]
+}

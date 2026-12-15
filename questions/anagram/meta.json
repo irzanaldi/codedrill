@@ -1,0 +1,9 @@
+{
+  "id": "anagram",
+  "slug": "anagram",
+  "title": "Valid anagram",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "sorting"],
+  "languages": ["js"]
+}
