@@ -5,10 +5,11 @@ import { runHarness } from '../grading/harness.ts'
 // timeout by the host. Receives {userCode, testCode}, grades, posts results.
 self.onmessage = (e: MessageEvent) => {
   const { userCode, testCode } = e.data as { userCode: string; testCode: string }
-  try {
-    const results = runHarness(userCode, testCode)
-    ;(self as unknown as Worker).postMessage({ ok: true, results })
-  } catch (err) {
-    ;(self as unknown as Worker).postMessage({ ok: false, error: (err as Error).message })
-  }
+  runHarness(userCode, testCode)
+    .then((results) => {
+      ;(self as unknown as Worker).postMessage({ ok: true, results })
+    })
+    .catch((err) => {
+      ;(self as unknown as Worker).postMessage({ ok: false, error: (err as Error).message })
+    })
 }

@@ -10,21 +10,22 @@ import { createFakeClock } from './fakeClock.ts'
  * controllable fake clock so throttle/debounce-style questions are testable via
  * `clock.tick(ms)`.
  *
- * Pure and side-effect free — runnable in node or a Web Worker.
+ * Test callbacks may be async (return a promise) — they are awaited in
+ * definition order — so Promise.all / promisify / retry-style questions work.
+ * Async questions should resolve via microtasks (not real timers).
+ *
+ * Returns a promise; runnable in node or a Web Worker.
  */
-export function runHarness(userCode: string, testCode: string): TestResult[] {
+export async function runHarness(userCode: string, testCode: string): Promise<TestResult[]> {
   const results: TestResult[] = []
   const clock = createFakeClock()
   const expect = makeExpect()
 
-  const test = (name: string, cb: () => void, opts?: { visible?: boolean }) => {
-    const visible = opts?.visible !== false
-    try {
-      cb()
-      results.push({ name, passed: true, visible })
-    } catch (e) {
-      results.push({ name, passed: false, error: (e as Error).message, visible })
-    }
+  // Tests are collected during the synchronous pass, then executed (and
+  // awaited) in order afterwards.
+  const cases: { name: string; cb: () => unknown; visible: boolean }[] = []
+  const test = (name: string, cb: () => unknown, opts?: { visible?: boolean }) => {
+    cases.push({ name, cb, visible: opts?.visible !== false })
   }
 
   const fakeSetInterval = () => {
@@ -47,6 +48,16 @@ export function runHarness(userCode: string, testCode: string): TestResult[] {
     fn(test, expect, clock, clock.api.setTimeout, clock.api.clearTimeout, fakeSetInterval, clock.api.Date)
   } catch (e) {
     results.push({ name: 'compile/run', passed: false, error: (e as Error).message, visible: true })
+    return results
+  }
+
+  for (const c of cases) {
+    try {
+      await c.cb()
+      results.push({ name: c.name, passed: true, visible: c.visible })
+    } catch (e) {
+      results.push({ name: c.name, passed: false, error: (e as Error).message, visible: c.visible })
+    }
   }
 
   return results
