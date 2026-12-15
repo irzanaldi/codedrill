@@ -1,0 +1,9 @@
+{
+  "id": "fibonacci",
+  "slug": "fibonacci",
+  "title": "Nth Fibonacci number",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "dynamic-programming"],
+  "languages": ["js"]
+}

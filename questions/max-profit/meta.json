@@ -1,0 +1,9 @@
+{
+  "id": "max-profit",
+  "slug": "max-profit",
+  "title": "Best time to buy and sell",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "greedy"],
+  "languages": ["js"]
+}

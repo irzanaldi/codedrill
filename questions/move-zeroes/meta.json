@@ -1,0 +1,9 @@
+{
+  "id": "move-zeroes",
+  "slug": "move-zeroes",
+  "title": "Move zeroes to the end",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "gcd",
+  "slug": "gcd",
+  "title": "Greatest common divisor",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "math"],
+  "languages": ["js"]
+}

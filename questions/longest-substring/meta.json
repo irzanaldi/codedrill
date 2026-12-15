@@ -1,0 +1,9 @@
+{
+  "id": "longest-substring",
+  "slug": "longest-substring",
+  "title": "Longest substring without repeats",
+  "difficulty": "medium",
+  "category": "Strings",
+  "tags": ["strings", "sliding-window"],
+  "languages": ["js"]
+}

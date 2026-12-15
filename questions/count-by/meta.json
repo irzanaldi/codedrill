@@ -1,0 +1,9 @@
+{
+  "id": "count-by",
+  "slug": "count-by",
+  "title": "Implement countBy()",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "objects"],
+  "languages": ["js"]
+}

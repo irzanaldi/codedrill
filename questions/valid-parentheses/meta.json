@@ -1,0 +1,9 @@
+{
+  "id": "valid-parentheses",
+  "slug": "valid-parentheses",
+  "title": "Valid parentheses",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "stack"],
+  "languages": ["js"]
+}

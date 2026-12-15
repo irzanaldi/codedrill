@@ -1,0 +1,9 @@
+{
+  "id": "longest-common-prefix",
+  "slug": "longest-common-prefix",
+  "title": "Longest common prefix",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings"],
+  "languages": ["js"]
+}

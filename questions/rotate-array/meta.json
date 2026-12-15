@@ -1,0 +1,9 @@
+{
+  "id": "rotate-array",
+  "slug": "rotate-array",
+  "title": "Rotate an array",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays"],
+  "languages": ["js"]
+}

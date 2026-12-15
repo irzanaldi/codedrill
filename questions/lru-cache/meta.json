@@ -1,0 +1,9 @@
+{
+  "id": "lru-cache",
+  "slug": "lru-cache",
+  "title": "LRU cache",
+  "difficulty": "medium",
+  "category": "FE Utils",
+  "tags": ["data-structures", "caching"],
+  "languages": ["js"]
+}

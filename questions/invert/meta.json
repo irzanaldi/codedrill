@@ -1,0 +1,9 @@
+{
+  "id": "invert",
+  "slug": "invert",
+  "title": "Invert an object",
+  "difficulty": "easy",
+  "category": "Objects",
+  "tags": ["objects"],
+  "languages": ["js"]
+}

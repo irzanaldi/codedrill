@@ -1,0 +1,9 @@
+{
+  "id": "binary-search",
+  "slug": "binary-search",
+  "title": "Binary search",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "search"],
+  "languages": ["js"]
+}
