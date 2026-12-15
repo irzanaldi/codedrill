@@ -1,0 +1,9 @@
+{
+  "id": "word-count",
+  "slug": "word-count",
+  "title": "Count words",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "parsing"],
+  "languages": ["js"]
+}
