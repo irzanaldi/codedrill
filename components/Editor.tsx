@@ -1,0 +1,29 @@
+'use client'
+
+import Editor from '@monaco-editor/react'
+
+export function CodeEditor({
+  value,
+  onChange,
+}: {
+  value: string
+  onChange: (v: string) => void
+}) {
+  return (
+    <Editor
+      height="100%"
+      defaultLanguage="javascript"
+      theme="vs-dark"
+      value={value}
+      onChange={(v) => onChange(v ?? '')}
+      options={{
+        minimap: { enabled: false },
+        fontSize: 14,
+        scrollBeyondLastLine: false,
+        tabSize: 2,
+        automaticLayout: true,
+        padding: { top: 12 },
+      }}
+    />
+  )
+}
