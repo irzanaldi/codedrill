@@ -1,0 +1,9 @@
+{
+  "id": "merge-sorted",
+  "slug": "merge-sorted",
+  "title": "Merge two sorted arrays",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "two-pointer"],
+  "languages": ["js"]
+}

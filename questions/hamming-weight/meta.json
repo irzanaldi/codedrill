@@ -1,0 +1,9 @@
+{
+  "id": "hamming-weight",
+  "slug": "hamming-weight",
+  "title": "Count set bits",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "bitwise"],
+  "languages": ["js"]
+}

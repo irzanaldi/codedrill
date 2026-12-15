@@ -1,0 +1,9 @@
+{
+  "id": "my-pow",
+  "slug": "my-pow",
+  "title": "Power function",
+  "difficulty": "medium",
+  "category": "Numbers",
+  "tags": ["numbers", "math"],
+  "languages": ["js"]
+}

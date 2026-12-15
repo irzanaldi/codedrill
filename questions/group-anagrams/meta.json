@@ -1,0 +1,9 @@
+{
+  "id": "group-anagrams",
+  "slug": "group-anagrams",
+  "title": "Group anagrams",
+  "difficulty": "medium",
+  "category": "Strings",
+  "tags": ["strings", "hash-map"],
+  "languages": ["js"]
+}

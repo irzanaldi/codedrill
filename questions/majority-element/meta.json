@@ -1,0 +1,9 @@
+{
+  "id": "majority-element",
+  "slug": "majority-element",
+  "title": "Majority element",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "voting"],
+  "languages": ["js"]
+}

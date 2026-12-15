@@ -1,0 +1,9 @@
+{
+  "id": "is-subsequence",
+  "slug": "is-subsequence",
+  "title": "Is subsequence",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "two-pointer"],
+  "languages": ["js"]
+}

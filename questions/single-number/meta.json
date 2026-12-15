@@ -1,0 +1,9 @@
+{
+  "id": "single-number",
+  "slug": "single-number",
+  "title": "Single number",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "bitwise"],
+  "languages": ["js"]
+}

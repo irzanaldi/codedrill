@@ -1,0 +1,9 @@
+{
+  "id": "partial",
+  "slug": "partial",
+  "title": "Partial application",
+  "difficulty": "easy",
+  "category": "FE Utils",
+  "tags": ["functions", "closure"],
+  "languages": ["js"]
+}

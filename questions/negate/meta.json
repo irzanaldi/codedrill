@@ -1,0 +1,9 @@
+{
+  "id": "negate",
+  "slug": "negate",
+  "title": "Negate a predicate",
+  "difficulty": "easy",
+  "category": "FE Utils",
+  "tags": ["functions", "predicate"],
+  "languages": ["js"]
+}

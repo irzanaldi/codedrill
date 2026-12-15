@@ -1,0 +1,9 @@
+{
+  "id": "reverse-integer",
+  "slug": "reverse-integer",
+  "title": "Reverse an integer",
+  "difficulty": "medium",
+  "category": "Numbers",
+  "tags": ["numbers", "math"],
+  "languages": ["js"]
+}

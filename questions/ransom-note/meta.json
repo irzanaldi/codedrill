@@ -1,0 +1,9 @@
+{
+  "id": "ransom-note",
+  "slug": "ransom-note",
+  "title": "Ransom note",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "hash-map"],
+  "languages": ["js"]
+}

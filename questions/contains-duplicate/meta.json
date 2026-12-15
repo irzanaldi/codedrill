@@ -1,0 +1,9 @@
+{
+  "id": "contains-duplicate",
+  "slug": "contains-duplicate",
+  "title": "Contains duplicate",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "set"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "map-values",
+  "slug": "map-values",
+  "title": "Map object values",
+  "difficulty": "easy",
+  "category": "Objects",
+  "tags": ["objects", "transform"],
+  "languages": ["js"]
+}

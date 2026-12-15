@@ -1,0 +1,9 @@
+{
+  "id": "flatten-object",
+  "slug": "flatten-object",
+  "title": "Flatten a nested object",
+  "difficulty": "medium",
+  "category": "Objects",
+  "tags": ["objects", "recursion"],
+  "languages": ["js"]
+}
