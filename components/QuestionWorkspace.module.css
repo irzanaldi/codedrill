@@ -1,0 +1,194 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  background: #0b1120;
+  color: #e2e8f0;
+}
+
+.header {
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid #1e293b;
+}
+
+.back {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.back:hover {
+  color: #e2e8f0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.3rem;
+}
+
+.titleRow h1 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.easy,
+.medium,
+.hard {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.easy {
+  background: #052e16;
+  color: #4ade80;
+}
+
+.medium {
+  background: #422006;
+  color: #fbbf24;
+}
+
+.hard {
+  background: #450a0a;
+  color: #f87171;
+}
+
+.solved {
+  color: #22c55e;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.panes {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(280px, 38%) 1fr;
+  min-height: 0;
+}
+
+.prompt {
+  padding: 1.25rem;
+  overflow-y: auto;
+  border-right: 1px solid #1e293b;
+}
+
+.markdown {
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.markdown :global(h1),
+.markdown :global(h2),
+.markdown :global(h3) {
+  margin-top: 1.2rem;
+}
+
+.markdown :global(code) {
+  background: #1e293b;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+.markdown :global(pre) {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  padding: 0.85rem;
+  overflow-x: auto;
+}
+
+.markdown :global(pre code) {
+  background: none;
+  padding: 0;
+}
+
+.markdown :global(blockquote) {
+  border-left: 3px solid #334155;
+  margin: 1rem 0;
+  padding: 0.25rem 0 0.25rem 0.85rem;
+  color: #94a3b8;
+}
+
+.work {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.editor {
+  flex: 1;
+  min-height: 0;
+}
+
+.toolbar {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.65rem 1rem;
+  border-top: 1px solid #1e293b;
+  border-bottom: 1px solid #1e293b;
+}
+
+.run,
+.reset {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border-radius: 7px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.run {
+  background: #2563eb;
+  color: white;
+}
+
+.run:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.reset {
+  background: transparent;
+  color: #94a3b8;
+  border-color: #334155;
+}
+
+.reset:hover:not(:disabled) {
+  color: #e2e8f0;
+}
+
+.run:disabled,
+.reset:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.results {
+  padding: 0.85rem 1rem;
+  max-height: 32%;
+  overflow-y: auto;
+}
+
+@media (max-width: 760px) {
+  .page {
+    height: auto;
+  }
+  .panes {
+    grid-template-columns: 1fr;
+  }
+  .prompt {
+    border-right: none;
+    border-bottom: 1px solid #1e293b;
+  }
+  .editor {
+    height: 55dvh;
+  }
+}
