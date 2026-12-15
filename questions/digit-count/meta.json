@@ -1,0 +1,9 @@
+{
+  "id": "digit-count",
+  "slug": "digit-count",
+  "title": "Count digits",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "counting"],
+  "languages": ["js"]
+}
