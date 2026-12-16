@@ -1,0 +1,9 @@
+{
+  "id": "permutations",
+  "slug": "permutations",
+  "title": "Permutations",
+  "difficulty": "medium",
+  "category": "Backtracking",
+  "tags": ["backtracking", "arrays"],
+  "languages": ["js"]
+}

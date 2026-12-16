@@ -1,0 +1,9 @@
+{
+  "id": "path-sum",
+  "slug": "path-sum",
+  "title": "Path sum",
+  "difficulty": "easy",
+  "category": "Trees",
+  "tags": ["trees", "recursion"],
+  "languages": ["js"]
+}

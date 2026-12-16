@@ -1,0 +1,9 @@
+{
+  "id": "max-area-island",
+  "slug": "max-area-island",
+  "title": "Max area of island",
+  "difficulty": "medium",
+  "category": "Graphs",
+  "tags": ["graphs", "dfs", "grid"],
+  "languages": ["js"]
+}

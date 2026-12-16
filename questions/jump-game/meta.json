@@ -1,0 +1,9 @@
+{
+  "id": "jump-game",
+  "slug": "jump-game",
+  "title": "Jump game",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["greedy", "arrays"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "kth-largest",
+  "slug": "kth-largest",
+  "title": "Kth largest element",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "sorting"],
+  "languages": ["js"]
+}

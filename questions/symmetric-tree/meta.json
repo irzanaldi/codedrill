@@ -1,0 +1,9 @@
+{
+  "id": "symmetric-tree",
+  "slug": "symmetric-tree",
+  "title": "Symmetric tree",
+  "difficulty": "medium",
+  "category": "Trees",
+  "tags": ["trees", "recursion"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "level-order",
+  "slug": "level-order",
+  "title": "Binary tree level order traversal",
+  "difficulty": "medium",
+  "category": "Trees",
+  "tags": ["trees", "bfs"],
+  "languages": ["js"]
+}

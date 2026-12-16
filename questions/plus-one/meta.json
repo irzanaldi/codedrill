@@ -1,0 +1,9 @@
+{
+  "id": "plus-one",
+  "slug": "plus-one",
+  "title": "Plus one",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "math"],
+  "languages": ["js"]
+}

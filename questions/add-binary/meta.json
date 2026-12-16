@@ -1,0 +1,9 @@
+{
+  "id": "add-binary",
+  "slug": "add-binary",
+  "title": "Add binary",
+  "difficulty": "medium",
+  "category": "Numbers",
+  "tags": ["numbers", "strings"],
+  "languages": ["js"]
+}

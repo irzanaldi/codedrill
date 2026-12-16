@@ -1,0 +1,9 @@
+{
+  "id": "flood-fill",
+  "slug": "flood-fill",
+  "title": "Flood fill",
+  "difficulty": "medium",
+  "category": "Graphs",
+  "tags": ["graphs", "dfs", "grid"],
+  "languages": ["js"]
+}

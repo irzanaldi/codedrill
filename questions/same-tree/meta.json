@@ -1,0 +1,9 @@
+{
+  "id": "same-tree",
+  "slug": "same-tree",
+  "title": "Same tree",
+  "difficulty": "easy",
+  "category": "Trees",
+  "tags": ["trees", "recursion"],
+  "languages": ["js"]
+}

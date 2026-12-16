@@ -1,0 +1,9 @@
+{
+  "id": "happy-number",
+  "slug": "happy-number",
+  "title": "Happy number",
+  "difficulty": "easy",
+  "category": "Numbers",
+  "tags": ["numbers", "cycle-detection"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "min-cost-climbing-stairs",
+  "slug": "min-cost-climbing-stairs",
+  "title": "Min cost climbing stairs",
+  "difficulty": "easy",
+  "category": "DP",
+  "tags": ["dp", "arrays"],
+  "languages": ["js"]
+}
