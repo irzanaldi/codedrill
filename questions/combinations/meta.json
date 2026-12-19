@@ -1,0 +1,9 @@
+{
+  "id": "combinations",
+  "slug": "combinations",
+  "title": "Combinations (n choose k)",
+  "difficulty": "medium",
+  "category": "Backtracking",
+  "tags": ["backtracking", "recursion"],
+  "languages": ["js"]
+}

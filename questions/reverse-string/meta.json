@@ -1,0 +1,9 @@
+{
+  "id": "reverse-string",
+  "slug": "reverse-string",
+  "title": "Reverse string in place",
+  "difficulty": "easy",
+  "category": "Strings",
+  "tags": ["strings", "two-pointers"],
+  "languages": ["js"]
+}

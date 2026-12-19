@@ -1,0 +1,9 @@
+{
+  "id": "decode-ways",
+  "slug": "decode-ways",
+  "title": "Decode ways",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["dp", "strings"],
+  "languages": ["js"]
+}

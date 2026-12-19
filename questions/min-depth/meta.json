@@ -1,0 +1,9 @@
+{
+  "id": "min-depth",
+  "slug": "min-depth",
+  "title": "Minimum depth of binary tree",
+  "difficulty": "easy",
+  "category": "Trees",
+  "tags": ["trees", "recursion"],
+  "languages": ["js"]
+}

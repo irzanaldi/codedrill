@@ -1,0 +1,9 @@
+{
+  "id": "next-greater-element",
+  "slug": "next-greater-element",
+  "title": "Next greater element",
+  "difficulty": "medium",
+  "category": "Stack",
+  "tags": ["stack", "monotonic-stack", "arrays"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "sort-colors",
+  "slug": "sort-colors",
+  "title": "Sort colors (Dutch flag)",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "two-pointers"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "diameter-of-tree",
+  "slug": "diameter-of-tree",
+  "title": "Diameter of binary tree",
+  "difficulty": "medium",
+  "category": "Trees",
+  "tags": ["trees", "recursion", "dfs"],
+  "languages": ["js"]
+}

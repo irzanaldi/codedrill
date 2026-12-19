@@ -1,0 +1,9 @@
+{
+  "id": "spiral-matrix",
+  "slug": "spiral-matrix",
+  "title": "Spiral matrix",
+  "difficulty": "medium",
+  "category": "Arrays",
+  "tags": ["arrays", "matrix", "simulation"],
+  "languages": ["js"]
+}

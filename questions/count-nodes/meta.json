@@ -1,0 +1,9 @@
+{
+  "id": "count-nodes",
+  "slug": "count-nodes",
+  "title": "Count tree nodes",
+  "difficulty": "easy",
+  "category": "Trees",
+  "tags": ["trees", "recursion"],
+  "languages": ["js"]
+}

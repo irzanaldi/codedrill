@@ -1,0 +1,9 @@
+{
+  "id": "sorted-squares",
+  "slug": "sorted-squares",
+  "title": "Squares of a sorted array",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "two-pointers"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "min-path-sum",
+  "slug": "min-path-sum",
+  "title": "Minimum path sum",
+  "difficulty": "medium",
+  "category": "DP",
+  "tags": ["dp", "matrix"],
+  "languages": ["js"]
+}

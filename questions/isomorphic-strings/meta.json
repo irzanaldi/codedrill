@@ -1,0 +1,9 @@
+{
+  "id": "isomorphic-strings",
+  "slug": "isomorphic-strings",
+  "title": "Isomorphic strings",
+  "difficulty": "medium",
+  "category": "Strings",
+  "tags": ["strings", "hash-map"],
+  "languages": ["js"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "eval-rpn",
+  "slug": "eval-rpn",
+  "title": "Evaluate reverse Polish notation",
+  "difficulty": "medium",
+  "category": "Stack",
+  "tags": ["stack", "math"],
+  "languages": ["js"]
+}

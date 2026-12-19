@@ -1,0 +1,9 @@
+{
+  "id": "search-insert-position",
+  "slug": "search-insert-position",
+  "title": "Search insert position",
+  "difficulty": "easy",
+  "category": "Arrays",
+  "tags": ["arrays", "binary-search"],
+  "languages": ["js"]
+}

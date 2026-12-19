@@ -1,0 +1,9 @@
+{
+  "id": "course-schedule",
+  "slug": "course-schedule",
+  "title": "Course schedule",
+  "difficulty": "medium",
+  "category": "Graphs",
+  "tags": ["graphs", "topological-sort", "bfs"],
+  "languages": ["js"]
+}

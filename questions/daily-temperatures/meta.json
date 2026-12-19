@@ -1,0 +1,9 @@
+{
+  "id": "daily-temperatures",
+  "slug": "daily-temperatures",
+  "title": "Daily temperatures",
+  "difficulty": "medium",
+  "category": "Stack",
+  "tags": ["stack", "monotonic-stack", "arrays"],
+  "languages": ["js"]
+}
